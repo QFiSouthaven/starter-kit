@@ -1,0 +1,3 @@
+# Line endings are load-bearing: tests byte-compare program output, and a fresh
+# Windows clone with CRLF would change every pinned string. Force LF everywhere.
+* text=auto eol=lf

@@ -1,0 +1,34 @@
+# starter-kit — spec
+
+The AI Project Starter Kit: the AI-development system that shipped Sxpr (78 versions, 375 builtins,
+1,454 tests) packaged as templates any project can adopt. Owner-approved product track, 2026-12-27:
+"the language is the proof of concept, the methodology is the product" — owner, Gemma 4 and market
+research agree.
+
+## v1.0 — the kit skeleton (this version)
+
+### File set (the complete v1.0 deliverable)
+- `README.md` — the product page: what it is, who it's for, what's inside, the proof
+- `CLAUDE.md` — this project's own constitution (an instance of `templates/CLAUDE.md`)
+- `SPEC.md` — this file: the kit's own version log (the method applied to itself)
+- `METHODOLOGY.md` — the whitepaper: the Spec → Pinned Test → Verify loop, codified (Gemma-drafted, Claude-verified)
+- `templates/CLAUDE.md` — generic project constitution, {{PLACEHOLDER}} form
+- `templates/SPEC.md` — the spec format: the `## vNN — feature` section contract
+- `templates/pin.test.js` — generic pinned-output test harness (spawn a CLI, byte-compare stdout)
+- `templates/package.json` — ESM switch template
+- `templates/.gitattributes` — `* text=auto eol=lf` (line endings are load-bearing)
+- `templates/workflow.js` — generic multi-agent pipeline skeleton (Claude-specs / executor-writes / verify)
+- `example/` — the wordstats project (from `Documents/example` @ 2ec5521) as the worked example;
+  its test's interpreter path is adjusted for the kit layout (`../../interpreter`)
+
+### Acceptance criteria
+1. Every file above exists.
+2. `example/test/wordstats.test.js` passes from inside the kit (resolves the interpreter at `../../interpreter`).
+3. One commit: `starter-kit v1.0 — the kit skeleton: ...` with the Co-Authored-By trailer.
+4. METHODOLOGY.md contains no claim the actual system can't support (Claude verifies every claim).
+5. README.md names the product, the buyer, and the proof in under 250 words.
+
+### Roadmap (not in v1.0)
+- v1.1 — publish to GitHub (outward-facing: owner approval required)
+- v1.2 — pricing + listing copy (Gumroad / LemonSqueezy)
+- v1.3 — course outline: "Ship real projects with Claude Code + a local LLM"

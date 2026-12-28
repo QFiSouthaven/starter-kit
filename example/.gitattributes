@@ -1,0 +1,4 @@
+# The tests byte-compare program output, so line endings are load-bearing.
+# Force LF in the working copy on every platform, or a fresh clone on Windows
+# would check out data/sample.txt with CRLF and the wordstats pin would break.
+* text=auto eol=lf

@@ -1,0 +1,14 @@
+; wordstats.sxpr — example v0.1: word statistics for data/sample.txt (SPEC.md §v0.1)
+; Run from this folder: node ../interpreter/bin/sxpr.js wordstats.sxpr
+; Pinned expected stdout — exactly the 2 lines after this comment block
+; (the four define lines silent per the interpreter's §5 echo rule;
+;  the two display lines print the total and unique word counts)
+; 15
+; 10
+
+(define text (read-file "data/sample.txt"))
+(define words (filter (lambda (w) (if (string-empty? w) #f #t)) (string-split (string-join (string-split text "\n") " ") " ")))
+(define counts (hash))
+(define swept (for-each (lambda (w) (hash-set! counts w (+ 1 (if (hash-has? counts w) (hash-ref counts w) 0)))) words))
+(display (length words))
+(display (hash-size counts))

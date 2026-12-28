@@ -1,0 +1,7 @@
+{
+  "name": "example",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Sxpr programs project — v0.1 wordstats",
+  "license": "MIT"
+}
