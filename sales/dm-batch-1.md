@@ -62,6 +62,6 @@ Selection logic: the 8 highest-fit YC small teams (chosen by how directly their 
 ---
 
 ## Swap candidate — BitPatrol (replaces Woz, which is acquired)
-**Send to:** being verified in the batch-2 scout (BitPatrol is target 1 of batch 2)
+**Send to:** ⚠ now known **acquired by Snyk** — dead swap; batch 1 ships the 9 live DMs (BitPatrol's DM moved to batch 2, entry 11)
 
 > Hi — a secret-scanning product built on AI-written code has a sharp edge: the generator can leak a secret into a diff and the tests won't catch it. Our system pins every version's exact expected output and byte-compares it — the pattern that shipped Sxpr (78 versions, 1,454 tests). Worth an audit on BitPatrol's repo?
