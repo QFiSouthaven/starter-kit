@@ -41,6 +41,9 @@ Owner-approved ("yes"); repo created at `github.com/QFiSouthaven/starter-kit` (p
 - `LICENSE` — MIT, copyright 2026 QFiSouthaven (matches the templates' declared license and the Sxpr precedent).
 - Pricing set under owner delegation: $29 launch, $49 list, team multi-seat at 3x.
 
-## v1.3 — course outline (this version)
+## v1.3 — course outline (shipped 2026-12-27)
 - `COURSE.md` — "Ship Real Projects with Claude Code + a Local LLM": 8 modules, ~4h video + companion repo, $149 (inside the $50–200 ladder band). Gemma 4 drafted it via belt_llm from a facts-only brief; Claude approved it as-is.
 - Completes the v1.0 roadmap: v1.1 publish ✓, v1.2 listing ✓, v1.3 course ✓.
+
+## v1.4 — payment route (this version)
+- Owner set the payment method: Cash App `$eviltrending` — buyers send payment there, replacing the Gumroad/LemonSqueezy storefront from the v1.0 roadmap. LISTING.md's price line now carries the handle; the sales page mirrors it with a copy button.

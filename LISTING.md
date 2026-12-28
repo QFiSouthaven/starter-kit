@@ -2,6 +2,7 @@
 The methodology and templates to make AI-built code trustworthy.
 
 $29 launch price ($49 after launch)
+Pay via Cash App: $eviltrending
 
 AI-generated code is currently untrusted. GitClear measured a ~4x growth in code duplication tied to AI-written code, while Veracode found a ~56% security pass rate across 100+ models. With ~90% of engineering organizations currently evaluating AI dev-tool ROI, you need a system that ensures reliability.
 
