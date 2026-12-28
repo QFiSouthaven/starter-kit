@@ -45,5 +45,10 @@ Owner-approved ("yes"); repo created at `github.com/QFiSouthaven/starter-kit` (p
 - `COURSE.md` — "Ship Real Projects with Claude Code + a Local LLM": 8 modules, ~4h video + companion repo, $149 (inside the $50–200 ladder band). Gemma 4 drafted it via belt_llm from a facts-only brief; Claude approved it as-is.
 - Completes the v1.0 roadmap: v1.1 publish ✓, v1.2 listing ✓, v1.3 course ✓.
 
-## v1.4 — payment route (this version)
+## v1.4 — payment route (shipped 2026-12-27)
 - Owner set the payment method: Cash App `$eviltrending` — buyers send payment there, replacing the Gumroad/LemonSqueezy storefront from the v1.0 roadmap. LISTING.md's price line now carries the handle; the sales page mirrors it with a copy button.
+
+## v1.5 — sales engine (this version)
+- `sales/outreach-script.md` — Gemma 4 draft via belt_llm, Claude-corrected (the cold DM's "100% reliability" claim fixed to "make every AI output verifiable").
+- `sales/launch-posts.md` — Claude-fork draft, approved as-is: X thread (8 tweets), r/ClaudeAI post, Show HN (71-char title), Product Hunt listing + maker comment.
+- `sales/target-list.md` — 50 verified prospects (24 YC X25/W25 via Extruct data-room pages, 15 TechCrunch/Crunchbase/SecondTalent seed announcements, 11 Claude Code agencies); method and gaps disclosed in the file, suspect rows excluded rather than padded.
