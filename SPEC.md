@@ -36,7 +36,11 @@ research agree.
 ## v1.1 — published to GitHub (shipped 2026-12-27)
 Owner-approved ("yes"); repo created at `github.com/QFiSouthaven/starter-kit` (public) and the v1.0 tree pushed. No file changes — the publish itself is the version.
 
-## v1.2 — listing + license (this version)
+## v1.2 — listing + license (shipped 2026-12-27)
 - `LISTING.md` — the product listing page: $29 launch / $49 list, hook, file list, personas, proof, FAQ, CTA. Gemma 4 drafted it via belt_llm from a facts-only brief; Claude approved it as-is (every claim verified against the repo).
 - `LICENSE` — MIT, copyright 2026 QFiSouthaven (matches the templates' declared license and the Sxpr precedent).
 - Pricing set under owner delegation: $29 launch, $49 list, team multi-seat at 3x.
+
+## v1.3 — course outline (this version)
+- `COURSE.md` — "Ship Real Projects with Claude Code + a Local LLM": 8 modules, ~4h video + companion repo, $149 (inside the $50–200 ladder band). Gemma 4 drafted it via belt_llm from a facts-only brief; Claude approved it as-is.
+- Completes the v1.0 roadmap: v1.1 publish ✓, v1.2 listing ✓, v1.3 course ✓.
