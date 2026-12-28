@@ -81,3 +81,18 @@ Source directories: [YC X25 list (Extruct)](https://www.extruct.ai/data-room/yco
 - **Category (b):** every row traces to a TechCrunch article URL, Crunchbase News roundup, or SecondTalent funding list returned by live searches (Jul–Dec 2026 plus one Nov 2025). Round sizes and lead investors are quoted from those results.
 - **Category (c):** drawn from three published 2026 "Claude Code agencies" roundups (AY Automate's own list, Phos AI Labs' list, Boldare's list) and YC's directory. These firms are the buyers who both adopt the system themselves and resell it onto client codebases.
 - **Known gaps:** YC's W2026/F2026 rosters were not fetchable (Forbes and CB Insights returned 403; the YC directory itself is JavaScript-rendered), so category (a) uses the X25 and W25 batches, which are still "recent" and fully verifiable. A December 2026 TechCrunch story on the Fig founder's new $41M startup could not be fetched to confirm the company name, so it was excluded rather than guessed.
+
+---
+
+## Audit addendum — 2026-12-28 (full-list status check)
+
+All 50 rows have now been status-checked: the 20 rows in `dm-batch-1.md` / `dm-batch-2.md` were verified per-entry (scout + independent re-check), and the remaining 30 were swept by an agent that located each company's live domain and curled it. The three rows the sweep marked UNVERIFIABLE (Concept, Bloom, Milestone) were re-checked directly against their cited TechCrunch sources — all three articles exist (HTTP 200, matching titles), so the companies are real; their web presence is just not findable.
+
+**Result: 37 rows clean · 13 flagged.**
+
+- **Acquired (3):** Woz → Kapital (WOZCODE discontinued Jan 20, 2027) · BitPatrol → Snyk · Fira → Artil
+- **Repositioned (4):** Rebolt (now aircraft MRO) · Godela (now "Sovereign AI for Hardware Engineering") · Bond (now "the AI to-do list that updates itself") · Dexterity (now "Dex — the self-driving workspace for operators")
+- **Real but no findable site (4):** Propolis (propolis.tech unreachable) · Concept · Bloom · Milestone — DM via X/founder where findable, else skip
+- **Domain corrections (2):** Provectus → provectus.com (the listed .ai is parked) · GoGloby → gogloby.com (the listed ogogloby.com was a typo)
+
+**Honest correction to the original method note:** "50 verified entries" meant *sourced*, and the sources were correct — but company *status* was not checked at build time, and 13 of 50 rows needed flagging or correcting once it was. The per-row DM handling lives in the batch files; this addendum is the master ledger. Future batches build only from the 37 clean rows.
